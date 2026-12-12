@@ -3294,6 +3294,11 @@
       "timestamp": "2026-12-12T14:43:11.091105",
       "commit": "edf19f9",
       "message": "docs: refresh project metadata"
+    },
+    {
+      "timestamp": "2026-12-12T14:43:11.091105",
+      "commit": "32369a4",
+      "message": "refactor: tidy activity metadata"
     }
   ]
 }
